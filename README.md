@@ -8,17 +8,17 @@ Setup & Execution Steps Follow these steps to reproduce the environment and run 
 
 Prerequisites
 
-# Update your package list first
+## Update your package list first
 sudo apt update
 
-# Install Mininet and Open vSwitch
+## Install Mininet and Open vSwitch
 sudo apt install mininet openvswitch-switch -y
 
-# Start and enable the Open vSwitch service
+## Start and enable the Open vSwitch service
 sudo systemctl start openvswitch-switch
 sudo systemctl enable openvswitch-switch
 
-#Installation & Deployment
+# Installation & Deployment
 
 1.Clone the POX Controller: git clone https://github.com/noxrepo/pox
 
